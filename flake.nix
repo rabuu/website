@@ -17,6 +17,7 @@
             typescript-language-server
             just
             sshpass
+            python3
           ];
         };
       }
