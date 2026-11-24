@@ -1,7 +1,6 @@
 #title-box {
-    margin: 2em;
-    padding: 0.2em;
-    text-align: center;
+    margin: 2em 1em;
+    text-decoration: underline;
 }
 
 #title-box h1 {
