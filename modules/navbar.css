@@ -28,7 +28,11 @@
 }
 
 #nav-label {
+    margin: 0;
+    line-height: 1;
     font-size: 120%;
+    position: relative;
+    top: 1px;
 }
 
 #nav-hamburger {
